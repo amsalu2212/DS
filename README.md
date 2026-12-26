@@ -78,6 +78,7 @@ pip install numpy pandas matplotlib opencv-python scipy scikit-learn pillow jupy
 ```
 
 ### Data
+Simply Download from my Github, or from my shared google drive named "Datasets.zip" and upload when the notebook cell redirect to upload file
 
 Download FVC2004 set B (DB1_B–DB4_B) and either:
 - Place it next to the notebook as `Datasets/` or `Dataset/`, or
@@ -86,13 +87,15 @@ Download FVC2004 set B (DB1_B–DB4_B) and either:
 
 The notebook asserts 320 images, 10 identities per sensor, 8 impressions each.
 
-### Run
+### Run==============
 
 ```bash
 jupyter notebook DS_Project.ipynb
 ```
 
-Run all cells top to bottom. The notebook is deterministic given `SEED = 2024`. For a quick smoke test, set `QUICK = True` (1 repeat, 10 rounds, 3 augmented views).
+Run all cells top to bottom. 
+When the 3rd notebook cell asks please upload datasets.zip files (You can get the file in my Google Drive, or Github repository) 
+The notebook is deterministic given `SEED = 2024`. For a quick smoke test, set `QUICK = True` (1 repeat, 10 rounds, 3 augmented views).
 
 All outputs are written to `fvc_results/` (figures, tables, conclusion) and zipped at the end.
 
@@ -144,7 +147,7 @@ All outputs are written to `fvc_results/` (figures, tables, conclusion) and zipp
 
 ## AI assistance disclosure
 
-Generative AI tools were used as a **writing  particularly output analysis and grammar checking, and coding assistant** during this project. Specifically, AI assistance helped with:
+Generative AI tools were used as a ** to help during preparing our reports particularly output analysis and grammar checking, and coding assistant** during this project. Specifically, AI assistance helped with:
 - Drafting and editing prose in the report and this README (structure, clarity, grammar).
 - Suggesting code snippets and debugging support for the NumPy implementation (e.g., gradient expressions, plotting boilerplate).
 - Explaining concepts and helping organise the literature review.
